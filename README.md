@@ -1,16 +1,135 @@
-## Hi there 👋
 
-<!--
-**Prashanth2907/Prashanth2907** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 👋 Hi, I'm Prashanth Adama
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">Aspiring Full Stack Java Developer | Java | Spring Boot | React.js</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Java+Developer;Building+Real-World+Applications;Java+%7C+Spring+Boot+%7C+React.js;Always+Learning+and+Building" alt="Typing introduction" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Prashanth2907&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/Prashanth2907?tab=followers">
+    <img src="https://img.shields.io/github/followers/Prashanth2907?label=FOLLOW+ME&logo=github&style=for-the-badge&color=8957E5" alt="Follow me on GitHub" />
+  </a>
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Computer Science Engineering Graduate (2025).
+- 💻 Passionate about Full Stack Development and Software Engineering.
+- ☕ Working with Java, Spring Boot, React.js and MySQL.
+- 🔭 Building real-world full-stack applications.
+- 🌱 Currently learning Hibernate, REST APIs and Data Structures & Algorithms.
+- 👯 Interested in collaborating on Java Full Stack projects.
+- 🎯 Focused on writing clean code and solving real-world problems.
+- 📫 Email: [**prashanthadama@gmail.com**](mailto:prashanthadama@gmail.com)
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark" alt="Java, Python and JavaScript" />
+</p>
+
+### 🎨 Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" alt="HTML, CSS, React and Tailwind CSS" />
+</p>
+
+### ⚙️ Backend & Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,mysql&theme=dark" alt="Spring Boot, Hibernate and MySQL" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" alt="Git, GitHub, Postman and VS Code" />
+</p>
+
+---
+
+## 💻 Featured Projects
+
+### 🔹 JobTrack – Job Tracking Application
+
+A full-stack application to manage and track job applications.
+
+**Technologies:** Java, Spring Boot, React.js, MySQL, JWT
+
+- User authentication and authorization.
+- Job application management.
+- Resume upload functionality.
+- REST API integration.
+
+<p align="left">
+  <a href="https://github.com/Prashanth2907/JobTracking_Application">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View JobTrack source code" />
+  </a>
+  <a href="https://job-tracking-application-nine.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Open JobTrack live demo" />
+  </a>
+</p>
+
+### 🔹 FocusBoard – Task Management Application
+
+A productivity application to organize and manage daily tasks.
+
+**Technologies:** React.js, JavaScript, HTML, CSS
+
+- Create and manage tasks.
+- Organize daily activities.
+- Responsive user interface.
+
+<p align="left">
+  <a href="https://github.com/Prashanth2907/FocusBoard-TaskManager">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View FocusBoard source code" />
+  </a>
+  <a href="https://focus-board-task-manager.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FocusBoard live demo" />
+  </a>
+</p>
+
+### 🔹 Netflix Clone – Movie Discovery Application
+
+A responsive movie discovery application with search, favorites and authentication features.
+
+**Technologies:** React.js, JavaScript, Context API, CSS, OMDb API
+
+- Movie search and detailed information.
+- Movie favorites and watchlist.
+- Login and signup pages.
+- Protected routes and responsive UI.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <b>Let's connect, collaborate, and grow together! 🚀</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Prashanth2907" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/adama-prashanth-965029241/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:prashanthadama@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/prashanth2907/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" width="48" height="48" alt="
