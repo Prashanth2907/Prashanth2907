@@ -80,22 +80,21 @@ A full-stack application to manage and track job applications.
   </a>
 </p>
 
-### 🔹 FocusBoard – Task Management Application
+### 🔹 RAG-Based Question Answering System
 
-A productivity application to organize and manage daily tasks.
+A Retrieval-Augmented Generation (RAG) application that processes documents and retrieves relevant information to answer user queries.
 
-**Technologies:** React.js, JavaScript, HTML, CSS
+**Technologies:** Python, LLaMA, FAISS, Vector Search, Document Chunking
 
-- Create and manage tasks.
-- Organize daily activities.
-- Responsive user interface.
+- Implemented five retrieval strategies for information retrieval.
+- Applied fixed-size and semantic chunking techniques.
+- Used vector search to retrieve relevant document chunks.
+- Built a question-answering workflow using retrieved context.
+- Explored different retrieval approaches to improve answer relevance.
 
 <p align="left">
-  <a href="https://github.com/Prashanth2907/FocusBoard-TaskManager">
-    <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View FocusBoard source code" />
-  </a>
-  <a href="https://focus-board-task-manager.vercel.app/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FocusBoard live demo" />
+  <a href="https://github.com/Prashanth2907/RAG-Project">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View RAG project source code" />
   </a>
 </p>
 
@@ -132,4 +131,19 @@ A responsive movie discovery application with search, favorites and authenticati
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://leetcode.com/prashanth2907/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" width="48" height="48" alt="
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" width="48" height="48" alt="LeetCode" />
+  </a>
+</p>
+
+<p align="center">
+  <b>💡 Building today. Learning every day. Improving with every commit.</b>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
+
+<p align="center">
+  <i>Keep Learning • Keep Building • Keep Growing 🚀</i>
+</p>
+
